@@ -14,7 +14,7 @@ For the user, there are two possibilities for specifying *pre-search filters* th
 - 1) The user can directly input appropriate _filter expressions_ in the *Universal Search Box* (1), e.g. keyword:"water quality”, or
 - 2) the user can use  various **UI Widgets**, for example the **Search Filter Ribbon**, that are provided for different type of search filters (spatial, temporal, keywords, ...).
 
-Some filters, like keywords, can occur multiple times. If not specified otherwise in the of the respective filter description, for each filter a separate filter expression is added to the **Universal Search String**.
+Some filters, like keywords, can occur multiple times. If not specified otherwise in the respective filter description, for each filter a separate filter expression is added to the **Universal Search String**.
 Thus, the preferred syntax for such filters is for example **not** `keywords:"water quality, catchments"` but `keyword:"water quality keyword:"catchments"`
 
 ## server-side: Universal Search API
