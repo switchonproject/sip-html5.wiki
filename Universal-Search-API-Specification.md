@@ -15,7 +15,7 @@ For the user, there are two possibilities for specifying *pre-search filters* th
 2. the user can use  various **UI Widgets**, for example the **Search Filter Ribbon**, that are provided for different type of search filters (spatial, temporal, keywords, ...). For some examples of such Widgets, please refer to  [User Interface Mockups](https://switchonproject.github.io/sip-html5/) ([Balsamiq Sources](https://github.com/switchonproject/sip-html5/tree/dev/res/design)).
 
 Some filters, like keywords, can occur multiple times. If not specified otherwise in the respective filter description, for each filter a separate filter expression is added to the **Universal Search String**.
-Thus, the preferred syntax for such filters is for example **not** `keywords:"water quality, catchments"` but `keyword:"water quality keyword:"catchments"`
+Thus, the preferred syntax for such filters is for example **not** `keywords:"water quality, catchments"` but `keyword:"water quality" keyword:"catchments"`
 
 ## Universal Search API
 
@@ -28,7 +28,7 @@ This is a non-exhaustive list of predefined filters that are needed for SWITCH-O
 
 The filter description mentions also to the **Standard Information Model** (SIM) of SWITCH-ON. For a general description of the SIM, please refer to the SWITCH-ON deliverable [D2.2 “Standard Information Model for Meta-Data”](https://drive.google.com/open?id=0B4DbtMVupQZsc3FIRzU2MDhEd3M&authuser=0). For a list of Meta-Data Repositories (Integration Base instances) that cen be used for development and testing, please refer to the [Developer Documentation](https://github.com/switchonproject/cids-custom-switchon/wiki/Developer-Documentation) of the cids-custom-switchon project.
 
-### (cids) Class
+### (cids) Classes
 Filter to restrict search results to specific (cids) classes. In SWITCH-ON there's only one class (Resource) that is relevant for the user. Currently, class filters are appended to the **Universal Search String**. If feasible, the API could be extended by a dedicated query parameter for classes like in the general CRUD REST API (yet to decided).
 * **Filter Specification:** _class_
 * **Parameter Specification**: _classname_
