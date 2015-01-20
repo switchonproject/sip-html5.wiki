@@ -37,10 +37,10 @@ The API returns a collection of complete cids JSON (resource) objects.
 ## Predefined Filters
 This is a non-exhaustive list of predefined filters that are needed for SWITCH-ON. Both the **Universal Search Box** and the **Universal Search API** are not limited to the search filters described below. They may accept any filter expression that conforms to the general format for filter expressions. 
 
-The filter description mentions also to the **Standard Information Model** (SIM) of SWITCH-ON. For a general description of the SIM, please refer to the SWITCH-ON deliverable [D2.2 “Standard Information Model for Meta-Data”](https://drive.google.com/open?id=0B4DbtMVupQZsc3FIRzU2MDhEd3M&authuser=0). For a list of Meta-Data Repositories (Integration Base instances) that cen be used for development and testing, please refer to the [Developer Documentation](https://github.com/switchonproject/cids-custom-switchon/wiki/Developer-Documentation) of the cids-custom-switchon project.
+The filter description mentions also to the **Standard Information Model** (SIM) of SWITCH-ON. For a general description of the SIM, please refer to the SWITCH-ON deliverable [D2.2 “Standard Information Model for Meta-Data”](https://drive.google.com/open?id=0B4DbtMVupQZsc3FIRzU2MDhEd3M&authuser=0). For a list of Meta-Data Repositories (Integration Base instances) that can be used for development and testing, please refer to the [Developer Documentation](https://github.com/switchonproject/cids-custom-switchon/wiki/Developer-Documentation) of the cids-custom-switchon project.
 
 ### (cids) Classes
-Filter to restrict search results to specific (cids) classes. In SWITCH-ON there's only one class (Resource) that is relevant for the user. Currently, class filters are appended to the **Universal Search String**.
+Filter to restrict search results to specific (cids) classes. In SWITCH-ON there's only one class (Resource) that is relevant for the user and all subsequent filters are related to attributes of the Resource class. 
 * **Filter Specification:** _class_
 * **Parameter Specification**: _classname_
 * **Occurrence**: 1...n
