@@ -72,7 +72,8 @@ Besides the specification of the search extent (Point or Polygon), an additional
 * **Filter Specification:** _geo_ and _geo_intersects_
 * **Parameter Specification**: 
  * _geo_: [WKT](http://en.wikipedia.org/wiki/Well-known_text) Point or Polygon
- * _geo_intersects_: true or false
+ * _geo-intersects_: true or false
+ * _geo-buffer_: > 0
 * **Occurrence**: 
  * _geo_: 0...1
  * _geo_intersects_: 0...1
